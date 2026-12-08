@@ -1,0 +1,251 @@
+/* FONTE CORMORANT GARAMOND */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* FONTE MANROPE */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-shadow: 0;
+}
+
+:root{
+    --Fonte-Cormorant-Garamont: Cormorant Garamond, sans-serif;
+    --Fonte-Manrope: Manrope, sans-serif;
+    --Preto-profundo: #10100E;
+    --Preto-secundario: #181714;
+    --Dourado-envelhecido: #B69A64;
+    --Dourado-claro: #D0B783;
+    --Branco-quente: #F1EDE5;
+    --Cinza-discreto: #A6A098;
+
+}
+
+/* CABEÇALHO */
+header{
+    padding: 0px 48px;
+    margin: 0px 56.4px;
+    display: flex;
+    min-height: 80px;
+    flex-direction: row;
+    align-items: center;
+    
+}
+
+.logo{
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 24px;
+    color: var(--Branco-quente);
+    font-weight: 300;
+    letter-spacing: 10.8px;
+    text-decoration: none;
+
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+    margin: 0 auto;
+
+}
+
+.links{
+    font-family: var(--Fonte-Manrope);
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    color: var(--Branco-quente);
+    cursor: pointer;
+    transition: 0.5s ease;
+    position: relative; 
+    padding-bottom: 4px;
+}
+
+.links::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--Dourado-claro);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.5s ease;
+}
+
+.links:hover::after {
+    transform: scaleX(1);
+}
+
+.links:hover{
+    color: var(--Dourado-claro);
+}
+
+.reserva{
+    display: inline-block;
+    padding: 14px 24px;
+    background-color: var(--Dourado-envelhecido);
+    font-family: var(--Fonte-Manrope);
+    font-size: 10px;
+    color: var(--Preto-profundo);
+    font-weight: 500;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reserva:hover {
+    background-color: var(--Dourado-claro);
+    box-shadow: 0 8px 25px rgba(208, 183, 131, 0.25); 
+}
+
+.reserva:active {
+    transform: translateY(0);
+}
+
+/* PRIMEIRA PÁGINA */
+main{
+    background: linear-gradient(to right,
+    rgba(16, 16, 14, 0.96) 0%,
+    rgba(16, 16, 14, 0.85) 38%,
+    rgba(16, 16, 14, 0.35) 70%,
+    rgba(16, 16, 14, 0.12) 100%),
+    url("../src/hero.png") center / cover no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    
+}
+
+.conteudo{
+    padding: 45px 6.5rem;
+    max-width: 544px;
+
+}
+
+.subtitulo{
+    font-family: var(--Fonte-Manrope);
+    font-size: 11px;
+    color: var(--Dourado-envelhecido);
+    font-weight: 500;
+    letter-spacing: 3.52px;
+}
+
+.conteudo h1{
+    margin: 24px 0px 0px;
+    font-family: var(--Fonte-Cormorant-Garamont);
+    color: var(--Branco-quente);
+    font-size: 90px;
+    font-weight: 400;
+
+}
+
+.cor__letra{
+    color: var(--Dourado-claro);
+    font-style: italic;
+}
+
+.detalhe{
+    margin: 32px 0px 0px;
+    color: var(--Dourado-envelhecido);
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+
+}
+
+.descricao{
+    font-family: var(--Fonte-Manrope);
+    font-size: 15px;
+    font-weight: 300;
+    margin: 32px 0px 0px;
+    color: var(--Branco-quente);
+    line-height: 32px;
+
+}
+
+.botoes{
+    display: flex;
+    flex-direction: row;
+    margin: 40px 0px 0px;
+    align-items: center;
+    gap: 30px;
+}
+
+.cardapio{
+    font-family: var(--Fonte-Manrope);
+    font-size: 11px;
+    padding: 16px 28px;
+    background-color: var(--Dourado-envelhecido);
+    color: var(--Preto-profundo);
+    letter-spacing: 2.64px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.5s ease;
+
+}
+
+.cardapio:hover{
+    background-color: var(--Dourado-claro);
+    box-shadow: 0 8px 25px rgba(208, 183, 131, 0.25); 
+}
+
+.historia{
+    font-family: var(--Fonte-Manrope);
+    font-size: 11px;
+    color: var(--Branco-quente);
+    font-weight: 500;
+    letter-spacing: 2.42px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    position: relative; 
+    padding-bottom: 4px;
+    text-decoration: none;
+}
+
+.historia__texto {
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.historia__texto::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--Dourado-envelhecido);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+}
+
+.seta {
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--Dourado-envelhecido);
+    border-radius: 50%;
+    color: var(--Dourado-claro);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+
+}
+
+.historia:hover .historia__texto::after {
+    transform: scaleX(1);
+}
+
+.historia:hover .seta {
+    background-color: var(--Dourado-envelhecido);
+    border-color: var(--Dourado-envelhecido);
+    color: var(--Preto-profundo);
+    transform: translateX(3px);
+}
