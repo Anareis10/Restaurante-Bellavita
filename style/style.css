@@ -313,3 +313,91 @@ main{
     color: var(--Cinza-discreto);
     margin: 8px 0px 0px;
 }
+
+/* SOBRE NÓS */
+.sobre{
+    background-color: var(--Preto-secundario);
+    padding: 160px 0px;
+
+}
+
+.espacos{
+    display: flex;
+    justify-content: space-between;
+    gap: 64px;
+    padding: 0px 48px;
+    margin: 0px 56px;
+
+}
+
+.fotos{
+    position: relative;
+    align-items: center;
+}
+
+.restaurante{
+    width: 734px;
+    height: 550.5px;
+}
+
+.chef{
+    position: absolute;
+    width: 222.4px;
+    height: 296.52px;
+    margin-left: -12.4rem;
+    margin-top: 18.8rem;
+    border: 1px solid rgba(182, 154, 100, 50%);
+    padding: 8px;
+}
+
+.texto__sobre{
+    padding: 0px 0px 0px 32px;
+
+}
+
+.espaco__superior{
+    margin-top: -3rem;
+}
+
+.texto__sobre h2{
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 60px;
+    margin: 20px 0px 0px;
+    color: var(--Branco-quente);
+    font-weight: 300;
+
+}
+
+.dados{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin: 40px 0px 0px;
+    padding: 32px 0px 0px;
+    border-top: 1px solid rgba(182, 154, 100, 25%);
+
+}
+
+.dado{
+    display: flex;
+    flex-direction: column;
+    width: 142px;
+    height: 84px;
+
+}
+
+.numero{
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 36px;
+    color: var(--Dourado-claro);
+
+}
+
+.descricao__dado{
+    font-family: var(--Fonte-Manrope);
+    font-size: 10px;
+    color: var(--Cinza-discreto);
+    margin: 4px 0px 0px;
+    letter-spacing: 1.8px;
+    font-weight: 300;
+}
