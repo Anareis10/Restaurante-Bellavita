@@ -249,3 +249,67 @@ main{
     color: var(--Preto-profundo);
     transform: translateX(3px);
 }
+
+.informacoes{
+    background-color: oklab(0.172215 -0.00116395 0.00388041 / 0.9);
+    border-top: 1px solid var(--Dourado-claro);
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 48px;
+
+}
+
+.ingrediente{
+    padding: 28px 32px 28px 0px;
+    margin-left: 56px;
+}
+
+.gastronomia{
+    padding: 28px 32px;
+
+}
+
+.vinho{
+    padding: 28px 0px 28px 32px;
+    margin-right: 56px;
+}
+
+.card{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+
+}
+
+.icone{
+    width: 32px;
+    height: 32px;
+    filter: invert(100%) sepia(14%) saturate(5723%) hue-rotate(316deg) brightness(82%) contrast(102%);
+}
+
+.linha{
+    border-right: 1px solid var(--Dourado-claro);
+}
+
+.coluna{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.coluna h3{
+    font-family: var(--Fonte-Manrope);
+    font-size: 11px;
+    color: var(--Branco-quente);
+    letter-spacing: 2.52px;
+
+}
+
+.coluna p{
+    font-family: var(--Fonte-Manrope);
+    font-size: 14.4px;
+    font-weight: 300;
+    color: var(--Cinza-discreto);
+    margin: 8px 0px 0px;
+}
