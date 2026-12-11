@@ -401,3 +401,164 @@ main{
     letter-spacing: 1.8px;
     font-weight: 300;
 }
+
+/* NOSSO CARDÁPIO */
+.nosso__cardapio{
+    padding: 144px 0px;
+    background-color: var(--Preto-profundo);
+
+}
+
+.conteudo__cardapio{
+    margin: 0px 56.4px;
+    padding: 0px 48px;
+}
+
+.titulo__cardapio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.titulo__cardapio h2{
+    margin: 20px 0px 0px;
+    font-size: 60px;
+    font-family: var(--Fonte-Cormorant-Garamont);
+    color: var(--Branco-quente);
+    font-weight: 300;
+
+}
+
+.abas{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: center;
+    margin: 56px 0px 0px;
+    padding: 20px 0px;
+    border-top: 1px solid var(--Dourado-envelhecido);
+    border-bottom: 1px solid var(--Dourado-envelhecido);
+
+}
+
+.aba{
+    text-decoration: none;
+    font-family: var(--Fonte-Manrope);
+    color: var(--Cinza-discreto);
+    font-size: 11px;
+    padding: 0px 0px 8px;
+    letter-spacing: 2.86px;
+    font-weight: 300;
+    background-color: var(--Preto-profundo);
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
+
+.aba:hover{
+    color: var(--Branco-quente);
+}
+
+.aba.ativa{
+    color: var(--Dourado-claro);
+    border-bottom: 1px solid var(--Dourado-claro);
+
+}
+
+.recado{
+    display: flex;
+    justify-content: center;
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 20px;
+    margin: 40px 0px 0px;
+    color: var(--Cinza-discreto);
+    font-style: italic;
+    
+}
+
+.menu{
+   margin: 64px 0px 0px;
+
+}
+
+.coluna__menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 64px;
+    margin: 0px 0px 128px;
+
+}
+
+.item{
+    display: grid;
+    grid-template-columns: 607px 1fr;
+    gap: 64px;
+    align-items: center;           
+    width: 100%;
+}
+
+.item img{
+    display:block;
+    box-sizing: border-box;
+    width: 607px;
+    height: 379px;
+    object-fit:cover;
+    padding: 8px;
+    border: 1px solid rgba(182, 154, 100, 50%);
+
+}
+
+.item__texto{
+    max-width: 480px;
+}
+
+.numero_prato{
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 60px;
+    color: #b69a6466;
+
+}
+
+.item h3{
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 48px;
+    color: var(--Branco-quente);
+    margin: 8px 0px 0px;
+    font-weight: 300;
+
+}
+
+.item i{
+    display: block;
+    margin: 24px 0px 0px;
+    background-color: var(--Dourado-envelhecido);
+    width: 64px;
+    height: 1px;
+
+}
+
+.descricao__prato{
+    font-family: var(--Fonte-Manrope);
+    font-size: 15px;
+    color: rgba(241, 237, 229, 0.7);
+    margin: 24px 0px 0px;
+
+}
+
+.preco{
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 14px;
+    color: var(--Dourado-envelhecido);
+    margin: 0px 8px 0px 0px;
+
+}
+
+.valor{
+    font-size: 24px;
+    color: var(--Dourado-claro);
+    margin: 24px 0px 0px;
+
+}
