@@ -291,6 +291,81 @@
         </div>
     </section>
 
+    <section class="reservas">
+        <div class="colunas__reserva">
+            <div class="imagem__mesa">
+                <img src="./src/mesa.png" alt="Mesa preparada para jantar à luz de velas">
+                <p>“Cada mesa, uma noite única.”</p>
+            </div>
+
+            <div class="reserva__form">
+                <p class="subtitulo">RESERVAS</p>
+
+                <h2>Reserve sua <span class="cor__letra"> experiência</span></h2>
+
+                <p class="descricao__reserva">Preencha os dados abaixo e nossa equipe confirmará sua mesa<br>em até duas horas.</p>
+
+                <form>
+                    <div class="titulo__campo">
+                        <label>NOME COMPLETO</label>
+                        <input type="text" placeholder="Seu nome">
+                    </div>
+
+                    <div class="duas__colunas">
+                        <div class="titulo__campo">
+                            <label>E-MAIL</label>
+                            <input type="email" placeholder="nome@exemplo.com.br">
+                        </div>
+
+                        <div class="titulo__campo">
+                            <label>TELEFONE</label>
+                            <input type="tel" placeholder="(11) 90000-0000">
+                        </div>
+                    </div>
+
+                    <div class="duas__colunas">
+                        <div class="titulo__campo">
+                            <label>DATA</label>
+                            <input type="date">
+                        </div>
+
+                        <div class="titulo__campo">
+                            <label>HORÁRIO</label>
+                            <select class="horario__reserva"  id="horario" name="horario">
+                                <option value="" disabled selected>Selecione</option>
+                                <option value="19:00">19h00</option>
+                                <option value="19:30">19h30</option>
+                                <option value="20:00">20h00</option>
+                                <option value="20:30">20h30</option>
+                                <option value="21:00">21h00</option>
+                                <option value="21:30">21h30</option>
+                                <option value="22:00">22h00</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="titulo__campo">
+                        <label>QUANTIDADE DE CONVIDADOS</label>
+                        <select class="convidados__reserva" id="convidados" name="convidados">
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="1">1 convidado</option>
+                            <option value="2">2 convidados</option>
+                            <option value="3">3 convidados</option>
+                            <option value="4">4 convidados</option>
+                            <option value="5">5 convidados</option>
+                            <option value="6">6 convidados</option>
+                            <option value="7">7 convidados</option>
+                            <option value="8">8 convidados</option>
+                            <option value="mais-de-8">Mais de 8 convidados</option>
+                        </select>
+                    </div>
+
+                    <button>SOLICITAR RESERVA</button>
+                </form>
+            </div>   
+        </div>
+    </section>
+
     <script src="./script.js"></script>
 </body>
 </html>

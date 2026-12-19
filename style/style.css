@@ -593,3 +593,180 @@ main{
     margin: 24px 0px 0px;
 
 }
+
+/* PÁGINA DE RESERVA */
+.reservas{
+    background-color: var(--Preto-secundario);
+    padding: 160px 0px;
+
+}
+
+.colunas__reserva{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 96px;
+    padding: 0px 48px;
+
+}
+
+.imagem__mesa{
+    position: relative;
+    width: 604px;
+    height: 755px;
+}
+
+.imagem__mesa img{
+    display: block;            /* tira o espaço extra abaixo da imagem */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    outline: 1px solid #B69A6450;
+    outline-offset: -20px;
+}
+
+.imagem__mesa p{
+    position: absolute;
+    left: 50px;
+    right: 50px;
+    bottom: 50px;
+
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 24px;
+    color: var(--Dourado-claro);
+    padding: 24px;
+    background-color: #10100ecc;
+    font-style: italic;
+}
+
+.reserva__form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.reserva__form h2{
+    font-family: var(--Fonte-Cormorant-Garamont);
+    font-size: 60px;
+    margin: 20px 0px 0px;
+    color: var(--Branco-quente);
+    font-weight: 300;
+
+}
+
+.descricao__reserva{
+    font-family: var(--Fonte-Manrope);
+    font-size: 15px;
+    margin: 24px 0px 0px;
+    color: rgba(241, 237, 229, 70%);
+
+}
+
+form{
+    margin: 48px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+
+}
+
+.titulo__campo{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.titulo__campo label{
+    font-family: var(--Fonte-Manrope);
+    font-size: 10px;
+    color: var(--Dourado-envelhecido);
+    margin: 0px 0px 4px;
+    font-weight: 300;
+    letter-spacing: 2.4px;
+
+}
+
+.titulo__campo input{
+    padding: 12px 0px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #B69A6450;
+    width: 510px;
+    color: var(--Branco-quente);
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.duas__colunas{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+}
+
+.duas__colunas input{
+    width: 239px;
+}
+
+.horario__reserva{
+    padding: 12px 0px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #B69A6450;
+    width: 239px;
+    color: var(--Branco-quente);
+    font-size: 15px;
+}
+
+.convidados__reserva{
+    padding: 12px 0px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #B69A6450;
+    width: 510px;
+    color: var(--Branco-quente);
+    font-size: 15px;
+}
+
+input:focus,
+select:focus{
+    outline: none;
+    border-bottom-color: var(--Dourado-claro);   /* só a linha muda */
+}
+
+select option{
+    background-color: var(--Preto-secundario);   /* fundo da lista */
+    color: var(--Branco-quente);
+}
+
+select option:checked,
+select option:hover{
+    background-color: var(--Dourado-envelhecido);
+    color: var(--Preto-profundo);
+}
+
+input[type="date"]{
+    color-scheme: dark;   /* o ícone e o calendário ficam claros */
+}
+
+form button{
+    font-family: var(--Fonte-Manrope);
+    font-size: 11px;
+    color: var(--Preto-profundo);
+    background-color: var(--Dourado-envelhecido);
+    margin: 16px 0px 0px;
+    padding: 20px 28px;
+    border: none;
+    letter-spacing: 2.4px;
+    width: 510px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+form button:hover {
+    background-color: var(--Dourado-claro);
+    box-shadow: 0 8px 25px rgba(208, 183, 131, 0.25); 
+}
+
+form button:active {
+    transform: translateY(0);
+}
